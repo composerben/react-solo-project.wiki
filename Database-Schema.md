@@ -8,7 +8,7 @@
 | username      | string        | not null, unique  |
 | email         | string        | not null, unique  |
 |hashedPassword | string        | not null          |
-|biography      | string        | not null          |
+|biography      | text          | not null          |
 | created_at    | datetime      | not null          |
 | updated_at    | datetime      | not null          |
 
