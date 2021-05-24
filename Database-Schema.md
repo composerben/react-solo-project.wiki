@@ -18,7 +18,7 @@
 |:-------------:|:-------------:|:-----------------:|
 |       id      | int           | PK, not null      |
 | name          | string        | not null          |
-| email         | string        | not null, unique  |
+| albumCover    | string        | not null          |
 | releaseDate   | int           | not null          |
 |genreId        | int           | not null, FK      |
 |userId         | int           | not null, FK      |
