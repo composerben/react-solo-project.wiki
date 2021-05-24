@@ -35,6 +35,7 @@
 |       id      | int           | PK, not null      |
 | name          | string        | not null          |
 | userId        | int           | not null, FK      |
+| trackNumber   | int           | not null,         |
 | albumId       | int           | not null, FK      |
 | created_at    | datetime      | not null          |
 | updated_at    | datetime      | not null          |
